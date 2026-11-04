@@ -104,6 +104,7 @@ class Mesh(backend.ClientMesh):
         self.uniforms[name] = xs
         self.sendUniform1i(server, name, *xs)
         send()
+backend.ClientMesh.storedAs = Mesh
 
 def textMesh(pos, text, color0 = (0.0, 0, 0, 1), color1 = (1.0, 1, 1, 1)):
     mesh = Mesh("builtins:text", None,
