@@ -14,6 +14,7 @@ def sendFile(path):
 
 @nw.writeable(str)
 class Texture:
+    storedAs = str
     def write(filename):
         return (filename,)
 
@@ -23,6 +24,7 @@ def sendReloadTexture(filename):
 
 @nw.writeable(str)
 class Shader:
+    storedAs = str
     def write(filename):
         return (filename,)
 
