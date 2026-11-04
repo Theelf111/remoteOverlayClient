@@ -33,7 +33,7 @@ def sendReloadShader(filename):
 @nw.withId(Shader, [float], [(str, Texture)])
 class ClientMesh:
     def __init__(self, shader, data = None, uniforms = None, textures = None):
-        self.shader = shader
+        self.shader = Shader(shader)
         self.data = data or []
         self.textures = textures or {}
         self.uniforms = uniforms or {}
