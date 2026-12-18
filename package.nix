@@ -7,7 +7,7 @@
   inherit (pythonPkgs) buildPythonPackage;
 in
   buildPythonPackage (final: {
-    pname = "remote-overlay-client";
+    pname = "remoteOverlayClient";
     version = "0.1";
 
     src = ./.;
